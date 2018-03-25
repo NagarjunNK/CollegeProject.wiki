@@ -82,27 +82,36 @@ The default port for Tomcat is 8080. After starting Tomcat on your local machine
 
 
 2.1 Java:
+
 	Java is a computer programming language. It enables programmers to write computer instructions using English based commands, instead of having to write in numeric codes. It’s known as a “high-level” language because it can be read and written easily by humans. Like English, Java has a set of rules that determine how the instructions are written. These rules are known as its “syntax”. Once a program has been written, the high-level instructions are translated into numeric codes that computers can understand and execute.
+
 2.2 Creator of Java:
+
 	In the early nineties, Java was created by a team led by James Gosling for Sun Microsystems. It was originally designed for use on digital mobile devices, such as cell phones. However, when Java 1.0 was released to the public in 1996, its main focus had shifted to use on the Internet. It provided more interactivity with users by giving developers a way to produce animated webpages . Over the years it has evolved as a successful language for use both on and off the Internet. A decade later, it’s still an extremely popular language with over 6.5million developers worldwide.
+
 2.3 Reason to choose Java:
+
 Java was designed with a few key principles in mind:
+
 Easy to Use: The fundamentals of Java came from a programming language called c++. Although c++ is a powerful language, it was felt to be too complex in its syntax, and inadequate for all of Java's requirements. Java built on, and improved the ideas of c++, to provide a programming language that was powerful and simple to use
 Reliability: Java needed to reduce the likelihood of fatal errors from programmer mistakes. With this in mind, object-oriented programming was introduced. Once data and its manipulation were packaged together in one place, it increased Java’s robustness.
+
 Secure: As Java was originally targeting mobile devices that would be exchanging data over networks, it was built to include a high level of security. Java is probably the most secure programming language to date
 Platform Independent: Programs needed to work regardless of the machine they were being executed on. Java was written to be a portable language that doesn't care about the operating system or the hardware of the computer.
 	The team at Sun Microsystems were successful in combining these key principles, and Java's popularity can be traced to it being a robust, secure, easy to use, and portable language.
+
 2.4.1 JVM:
 	JVM (Java Virtual Machine) is an abstract machine. It is a specification that provides runtime environment in which java bytecode can be executed.
 	JVMs are available for many hardware and software platforms. JVM, JRE and JDK are platform dependent because configuration of each OS differs. But, Java is platform independent.
 
 The JVM performs following main tasks:
-Loads code
-Verifies code
-Executes code
-Provides runtime environment
+* Loads code
+* Verifies code
+* Executes code
+* Provides runtime environment
 
 2.4.2 JRE:
+
 JRE is an acronym for Java Runtime Environment.It is used to provide runtime environment.It is the implementation of JVM. It physically exists. It contains set of libraries + other files that JVM uses at runtime.
 Implementation of JVMs are also actively released by other companies besides Sun Micro Systems.
 
@@ -117,28 +126,45 @@ Implementation of JVMs are also actively released by other companies besides Sun
 
 
 2.4.3 JDK:
+
 JDK is an acronym for Java Development Kit.It physically exists.It contains JRE + development tools.
 
 
 2.4.4. Types of Java Applications:
+
 There are mainly 4 type of applications that can be created using java programming:
+
 	1) Standalone Application
+
 		It is also known as desktop application or window-based application. An application that we need to install on every machine such as media player, antivirus etc. AWT and Swing are used in java for creating standalone applications.
+
 	2) Web Application
+
 		An application that runs on the server side and creates dynamic page, is called web application. Currently, servlet, jsp, struts, jsf etc. technologies are used for creating web applications in java.
+
 	3) Enterprise Application
+
 		An application that is distributed in nature, such as banking applications etc. It has the advantage of high level security, load balancing and clustering. In java, EJB is used for creating enterprise applications.
+
 	4) Mobile Application
+
 		An application that is created for mobile devices. Currently Android and Java ME are used for creating mobile applications.
 
 
 
+
 2.5.1 Setting Up the Java Path for Windows:
+
 Assuming you have installed Java in c:\Program Files\java\jdk directory −
+
 Right-click on 'My Computer' and select 'Properties'.
+
 Click the 'Environment variables' button under the 'Advanced' tab.
+
 Now, alter the 'Path' variable so that it also contains the path to the Java executable. Example, if the path is currently set to 'C:\WINDOWS\SYSTEM32', then change your path to read 'C:\WINDOWS\SYSTEM32;c:\Program Files\java\jdk\bin'.
+
 2.5.2. Setting Up the ava Path for Linux, UNIX, Solaris, FreeBSD:
+
 	Environment variable PATH should be set to point to where the Java binaries have been installed. Refer to your shell documentation, if you have trouble doing this.
 	Example, if you use bash as your shell, then you would add the following line to the end of your '.bashrc: export PATH = /path/to/java:$PATH'
 
