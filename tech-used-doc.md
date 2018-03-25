@@ -6,15 +6,18 @@ Technology used:
 5. jQuery
 
 1.1. Apache Tomcat:
+
 	Apache Tomcat is an open source web server that is developed by Apache software foundation. It basically make our Java Web applications to run on host and server based system and it is configured on local host port 8080. It generally runs JSP, Servlet etc. There is a built in web container called Catalina in the tomcat bin directory. It loads all http related request and has privilege to instantiate the GET and POST method's object . It also uses cynote I.e a http connector through network layer of the computer. All the execution is managed by JSP engine.
 
 1.2. Installation:
+
 1.2.1. Ubuntu Linux:
+
 	For Ubuntu you can install Tomcat via the following commands.
-		sudo apt-get install tomcat7
-		sudo apt-get install tomcat7-admin
-		sudo apt-get install tomcat7-docs
-		sudo apt-get install tomcat7-examples
+		> sudo apt-get install tomcat7
+> 		sudo apt-get install tomcat7-admin
+> 		sudo apt-get install tomcat7-docs
+> 		sudo apt-get install tomcat7-examples
 1.2.2. Windows:
 	Download the Windows installer for Tomcat7 from the Apache Tomcat Homepage and run the installer.
 
